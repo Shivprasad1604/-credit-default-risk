@@ -1,0 +1,40 @@
+{
+  "benchmark": {
+    "LogisticRegression": {
+      "accuracy": 0.7666666666666667,
+      "precision": 0.4768253968253968,
+      "recall": 0.5659382064807837,
+      "f1": 0.5175740868366644,
+      "roc_auc": 0.7461022458862347
+    },
+    "RandomForest": {
+      "accuracy": 0.7975,
+      "precision": 0.5473773265651438,
+      "recall": 0.4875659382064808,
+      "f1": 0.5157433240334794,
+      "roc_auc": 0.7614175035247943
+    },
+    "XGBoost (untuned)": {
+      "accuracy": 0.754,
+      "precision": 0.4555754323196184,
+      "recall": 0.5757347400150716,
+      "f1": 0.5086551264980027,
+      "roc_auc": 0.7554424066423364
+    },
+    "XGBoost (tuned)": {
+      "accuracy": 0.7565,
+      "precision": 0.4630242825607064,
+      "recall": 0.6322532027128862,
+      "f1": 0.5345651481363491,
+      "roc_auc": 0.7798082782796714
+    }
+  },
+  "best_params": {
+    "learning_rate": 0.05,
+    "max_depth": 4,
+    "n_estimators": 200,
+    "subsample": 0.8
+  },
+  "gini": 0.5596165565593427,
+  "scale_pos_weight": 3.520625353173856
+}

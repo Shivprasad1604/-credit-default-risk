@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+data/credit.db
+models/test_split.joblib
+models/scored_portfolio.joblib

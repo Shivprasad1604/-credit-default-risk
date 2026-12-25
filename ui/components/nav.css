@@ -1,0 +1,7 @@
+nav { position: relative; display: flex; flex-direction: column; gap: 4px; }
+nav.h { flex-direction: row; overflow-x: auto; scrollbar-width: none; padding: 5px; border: 1px solid var(--line); border-radius: 14px; background: var(--glass); }
+button { position: relative; z-index: 1; display: flex; align-items: center; gap: .75rem; padding: .62rem .8rem; border-radius: 11px; font-size: .89rem; font-weight: 600; color: var(--muted); text-align: left; white-space: nowrap; transition: color .2s, background .2s; }
+button svg { width: 18px; height: 18px; flex: none; transition: color .25s; }
+button:hover { color: var(--text); }
+button[aria-current] { color: var(--text); } button[aria-current] svg { color: var(--accent); }
+.ind { position: absolute; left: 0; top: 0; border-radius: 11px; background: color-mix(in srgb, var(--accent) 13%, transparent); border: 1px solid color-mix(in srgb, var(--accent) 34%, transparent); box-shadow: 0 0 22px -6px color-mix(in srgb, var(--accent) 60%, transparent); transition: transform .34s cubic-bezier(.3,.8,.2,1), width .34s, height .34s; }

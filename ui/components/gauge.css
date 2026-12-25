@@ -1,0 +1,5 @@
+.c { display: grid; justify-items: center; text-align: center; position: relative; } svg.gg { width: min(100%, 360px); overflow: visible; }
+.nd { transition: transform .7s cubic-bezier(.3,1.25,.4,1); transform-origin: 150px 150px; } .z { transition: opacity .3s; }
+.v { font-size: 3rem; font-weight: 700; line-height: 1; margin-top: -.4rem; } .s { font-size: .86rem; color: var(--muted); margin: .4rem 0 1rem; }
+.vd { display: inline-flex; align-items: center; gap: .55rem; padding: .5rem 1rem; border-radius: 11px; font-weight: 700; font-size: .95rem; background: color-mix(in srgb, var(--c) 17%, transparent); border: 1px solid color-mix(in srgb, var(--c) 50%, transparent); transition: background .4s, border-color .4s; } .vd::before { content: ""; width: 9px; height: 9px; border-radius: 3px; background: var(--c); } .vd small { font-weight: 500; font-size: .82rem; color: var(--muted); }
+.f { display: flex; gap: 2rem; margin-top: 1.3rem; flex-wrap: wrap; justify-content: center; } .f span { display: block; font-size: .78rem; color: var(--muted); } .f b { font-size: 1.05rem; font-weight: 600; }

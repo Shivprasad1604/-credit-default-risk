@@ -1,0 +1,6 @@
+:host, .root { display: block; font-family: var(--sans); color: var(--text); }
+* { box-sizing: border-box; }
+.n { font-family: var(--mono); font-variant-numeric: tabular-nums; letter-spacing: -.03em; }
+button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+button:focus-visible, input:focus-visible, [tabindex]:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }

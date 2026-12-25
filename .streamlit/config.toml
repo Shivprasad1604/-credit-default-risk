@@ -1,9 +1,17 @@
 [theme]
-base = "light"
-primaryColor = "#A8873A"
-backgroundColor = "#E3E9E5"
-secondaryBackgroundColor = "#D3DDD7"
-textColor = "#1C2A3A"
+base = "dark"
+primaryColor = "#22C3DD"
+backgroundColor = "#080F1E"
+secondaryBackgroundColor = "#101B30"
+textColor = "#E8EEF9"
+borderColor = "#22304A"
+baseRadius = "12px"
+buttonRadius = "10px"
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap"
 
 [server]
 headless = true
+
+[client]
+toolbarMode = "minimal"

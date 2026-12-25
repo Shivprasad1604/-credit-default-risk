@@ -1,0 +1,8 @@
+.g { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 1rem; }
+.k { border-radius: 16px; border: 1px solid var(--line); background: var(--card); padding: 1.05rem 1.15rem 1.1rem; transition: border-color .28s; box-shadow: var(--shadow); }
+.plain .k { background: none; box-shadow: none; border-width: 0 0 0 1px; border-radius: 0; padding: .1rem 0 .1rem 1.1rem; }
+.k:hover { border-color: var(--line2); }
+.h { display: flex; align-items: center; gap: .5rem; font-size: .88rem; font-weight: 600; color: var(--muted); } .h i { width: 10px; height: 10px; border-radius: 3px; }
+.v { font-size: 1.8rem; font-weight: 700; line-height: 1.2; margin: .4rem 0 .15rem; } .d { font-size: .82rem; color: var(--muted); line-height: 1.5; margin: 0; }
+.mt { margin-top: .75rem; display: grid; grid-template-columns: auto 1fr auto; gap: .4rem .6rem; align-items: center; font-size: .76rem; color: var(--muted); }
+.tr { height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--text) 9%, transparent); overflow: hidden; } .tr i { display: block; height: 100%; border-radius: 3px; width: 0; transition: width .6s cubic-bezier(.2,.8,.2,1); }

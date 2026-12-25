@@ -222,7 +222,7 @@ Or run everything at once: `bash run_all.sh` (Mac/Linux) or `run_all.bat` (Windo
 
 ## Interactive dashboard (Streamlit)
 
-`app.py` is a web dashboard built on the pipeline's outputs. It has five tabs: portfolio KPIs, risk tiers and the concentration curve, a watch list you can download, a live scorer for a new customer with a SHAP explanation, and model metrics. The sidebar filters by tier, credit band and age, and has an LGD slider.
+`app.py` is a web dashboard built on the pipeline's outputs. It has five pages: the portfolio overview, risk tiers with a review-capacity curve and a what-if loss simulator, a searchable watch list, a live scorer with a SHAP explanation, and model metrics. The sidebar filters by tier, credit band and age, and has an LGD slider. Clicking a bar in the credit-limit or age chart filters the whole page. There is a dark and a light theme. The look lives in `ui/`: tokens and chart template in `theme.py`, page styles in `styles.css`, custom widgets in `components/`.
 
 ```bash
 pip install -r requirements.txt

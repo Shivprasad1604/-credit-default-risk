@@ -1,0 +1,24 @@
+.hero { position: relative; overflow: hidden; border-radius: 20px; border: 1px solid var(--line); background: var(--card); box-shadow: var(--shadow); display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 1.5rem; padding: 2rem 2.1rem; container-type: inline-size; }
+.glow { position: absolute; width: 640px; height: 640px; right: -140px; top: -210px; border-radius: 50%; background: radial-gradient(closest-side, color-mix(in srgb, var(--sev) 26%, transparent), transparent); transition: background .6s; pointer-events: none; animation: breathe 9s ease-in-out infinite alternate; }
+@keyframes breathe { to { transform: scale(1.1); opacity: .75; } }
+canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; -webkit-mask: linear-gradient(90deg, transparent 12%, #000 60%); mask: linear-gradient(90deg, transparent 12%, #000 60%); }
+.l, .r { position: relative; z-index: 1; } .l { display: flex; flex-direction: column; }
+.lab { font-size: .95rem; font-weight: 600; color: var(--muted); margin: 0; }
+.big { font-size: clamp(2.7rem, 5.4cqi, 4.2rem); font-weight: 700; line-height: 1.05; margin: .35rem 0 .7rem; }
+.say { margin: 0; font-size: 1.02rem; line-height: 1.55; max-width: 44ch; color: var(--muted); } .say b { color: var(--text); font-weight: 600; }
+.stats { display: flex; flex-wrap: wrap; gap: 1rem 2.2rem; margin-top: auto; padding-top: 1.7rem; }
+.stats div > span { display: block; font-size: .8rem; color: var(--muted); margin-bottom: .2rem; } .stats .n { font-size: 1.28rem; font-weight: 600; }
+.stats small { font: 500 .76rem var(--mono); color: var(--faint); }
+.r { display: grid; grid-template-columns: minmax(170px, 210px) minmax(0, 1fr); gap: 1.3rem; align-items: center; }
+.dial { position: relative; } .dial svg { width: 100%; display: block; overflow: visible; }
+.seg { cursor: pointer; transition: stroke-width .25s, opacity .25s; } .seg.dim { opacity: .28; } .seg.on { stroke-width: 19; }
+.val { transition: stroke-dashoffset .8s cubic-bezier(.2,.8,.2,1), stroke .5s; }
+.mid { position: absolute; inset: 0; display: grid; place-content: center; text-align: center; pointer-events: none; }
+.mid .n { font-size: 1.75rem; font-weight: 700; } .mid span { font-size: .75rem; color: var(--muted); max-width: 12ch; line-height: 1.35; margin: 0 auto; }
+.leg { display: grid; gap: 3px; } .leg p { margin: 0 0 .35rem .6rem; font-size: .8rem; color: var(--muted); }
+.leg button { display: grid; grid-template-columns: 10px 1fr auto auto; gap: .6rem; align-items: center; padding: .48rem .6rem; border-radius: 10px; font-size: .85rem; font-weight: 600; text-align: left; transition: background .2s; width: 100%; }
+.leg button:hover, .leg button.on { background: color-mix(in srgb, var(--text) 7%, transparent); }
+.leg i { width: 10px; height: 10px; border-radius: 3px; } .leg .n { font-size: .82rem; font-weight: 500; } .leg .s { color: var(--muted); min-width: 4ch; text-align: right; }
+.cap { position: absolute; right: 1.1rem; bottom: .55rem; font-size: .7rem; color: var(--faint); z-index: 1; margin: 0; }
+@container (max-width: 880px) { .r { grid-template-columns: 1fr; justify-items: center; gap: .8rem; } .dial { width: 200px; } .leg { width: 100%; } }
+@media (max-width: 900px) { .hero { grid-template-columns: 1fr; padding: 1.5rem 1.3rem 2rem; } .r { grid-template-columns: 1fr; justify-items: center; } .dial { width: 210px; } .leg { width: 100%; } }
